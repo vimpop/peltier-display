@@ -1,0 +1,134 @@
+{
+  "name": "PeltierBlocks",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-26 02:29:34",
+  "updated_at": "2026-12-26 02:29:34",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "70ed6df6fe5f0836",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": {
+    "defaultSheet": "70ed6df6fe5f0836",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true
+        }
+      }
+    }
+  },
+  "profile": {
+    "boards": {
+      "ec320380b29f01d2": {
+        "uuid": "ec320380b29f01d2",
+        "title": "BLOCK-DRV8837",
+        "zIndex": 1
+      },
+      "3990bd28db3647ed": {
+        "uuid": "3990bd28db3647ed",
+        "title": "Modular-Peltier-Rev4",
+        "zIndex": 3
+      }
+    },
+    "schematics": {
+      "b88205f12dc6565a": {
+        "uuid": "b88205f12dc6565a",
+        "name": "BLK-DRV8837",
+        "board": "ec320380b29f01d2",
+        "source": "",
+        "version": "1794228880719",
+        "updateTime": 1794228880719
+      },
+      "b92fcd1b584bb031": {
+        "uuid": "b92fcd1b584bb031",
+        "name": "Schematic2",
+        "board": "3990bd28db3647ed",
+        "source": "",
+        "version": "1798248514505",
+        "updateTime": 1798248514505
+      }
+    },
+    "sheets": {
+      "e033ec5be1c7eb08": {
+        "uuid": "e033ec5be1c7eb08",
+        "title": "P1",
+        "schematic_uuid": "b88205f12dc6565a",
+        "zIndex": 1,
+        "source": "3610200bb09e933b|9bfc7e3f2eac4c2690a486759bfbf320",
+        "version": "1794228880719",
+        "updateTime": 1794228880719
+      },
+      "df3eef8f01cd0366": {
+        "uuid": "df3eef8f01cd0366",
+        "title": "P1",
+        "schematic_uuid": "b92fcd1b584bb031",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798248514505",
+        "updateTime": 1798248514505
+      }
+    },
+    "pcbs": {
+      "15152c074cde4ed3": {
+        "uuid": "15152c074cde4ed3",
+        "title": "BLK-DRV8837",
+        "board": "ec320380b29f01d2",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1793695989574",
+        "updateTime": 1793695989574
+      },
+      "51a6547c0edd920f": {
+        "uuid": "51a6547c0edd920f",
+        "title": "PCB2",
+        "board": "3990bd28db3647ed",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798250164775",
+        "updateTime": 1798250164775
+      }
+    },
+    "panels": {
+      "24fa967c413ba033": {
+        "uuid": "24fa967c413ba033",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {
+      "9f3b47ea8e62a0d7": {
+        "uuid": "9f3b47ea8e62a0d7",
+        "title": "BLK-DRV8837",
+        "docType": 17,
+        "source": "",
+        "version": "1793272960325",
+        "updateTime": 1793272960325
+      }
+    },
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  }
+}
