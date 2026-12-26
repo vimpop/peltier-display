@@ -1,12 +1,23 @@
 # Peltier display
 
-| By eye | Thermal camera |
-|:---:|:---:|
-| <img src="images/heart-photo.jpg" alt="The display on a desk, connected to an Arduino, with nothing visible on it" width="300"> | <img src="images/heart-thermal.jpg" alt="The same display through a thermal camera, showing a glowing heart" width="300"> |
-
-<img src="images/bad-apple.gif" alt="Bad Apple!! playing on the display, next to the original video, sped up 40 times" width="560">
-
-*Bad Apple!! on the display, next to the original video. Sped up 40×.*
+<div align="center">
+<table align="center">
+  <tr>
+    <th>By eye</th>
+    <th>Thermal camera</th>
+  </tr>
+  <tr>
+    <td><img src="images/heart-photo.jpg" alt="The display on a desk, connected to an Arduino, with nothing visible on it" width="300"></td>
+    <td><img src="images/heart-thermal.jpg" alt="The same display through a thermal camera, showing a glowing heart" width="300"></td>
+  </tr>
+  <tr>
+    <th colspan="2">Playing Bad Apple!! (40× speed)</th>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="images/bad-apple.gif" alt="Bad Apple!! playing on the display, next to the original video" width="626"></td>
+  </tr>
+</table>
+</div>
 
 An 8×8 display that uses Peltier elements as pixels. It draws with heat instead of light: each pixel can be heated or cooled on its own, and you view the picture through a thermal camera.
 
